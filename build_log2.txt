@@ -1,0 +1,119 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 17 modules transformed.
+node.exe : 
+[31mΓ£ù[39m Build 
+failed in 3.44s
+At C:\Program Files\n
+odejs\npx.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([31mΓ£   
+ ù[39m Build fai    
+led in 3.44s:Str    
+ing) [], RemoteE    
+xception
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+[31merror during 
+build:
+[31m[vite:css] 
+[postcss] G:/Elite/Fr
+ontend/new/qoder/zest
+/zest/src/index.css:1
+27:5: @apply should 
+not be used with the 
+'group' utility[31m
+file: [36mG:/Elite/F
+rontend/new/qoder/zes
+t/zest/src/index.css:
+127:4[31m
+    at Input.error (G
+:\Elite\Frontend\new\
+qoder\zest\zest\node_
+modules\postcss\lib\i
+nput.js:135:16)
+    at AtRule.error (
+G:\Elite\Frontend\new
+\qoder\zest\zest\node
+_modules\postcss\lib\
+node.js:146:32)
+    at processApply (
+G:\Elite\Frontend\new
+\qoder\zest\zest\node
+_modules\tailwindcss\
+lib\lib\expandApplyAt
+Rules.js:377:29)
+    at G:\Elite\Front
+end\new\qoder\zest\ze
+st\node_modules\tailw
+indcss\lib\lib\expand
+ApplyAtRules.js:551:9
+    at G:\Elite\Front
+end\new\qoder\zest\ze
+st\node_modules\tailw
+indcss\lib\processTai
+lwindFeatures.js:55:5
+0
+    at async plugins 
+(G:\Elite\Frontend\ne
+w\qoder\zest\zest\nod
+e_modules\tailwindcss
+\lib\plugin.js:38:17)
+    at async 
+LazyResult.runAsync (
+G:\Elite\Frontend\new
+\qoder\zest\zest\node
+_modules\postcss\lib\
+lazy-result.js:293:11
+)
+    at async 
+runPostCSS (file:///G
+:/Elite/Frontend/new/
+qoder/zest/zest/node_
+modules/vite/dist/nod
+e/chunks/config.js:30
+145:19)
+    at async 
+compilePostCSS (file:
+///G:/Elite/Frontend/
+new/qoder/zest/zest/n
+ode_modules/vite/dist
+/node/chunks/config.j
+s:30129:6)
+    at async 
+compileCSS (file:///G
+:/Elite/Frontend/new/
+qoder/zest/zest/node_
+modules/vite/dist/nod
+e/chunks/config.js:30
+059:26)
+    at async 
+Object.handler (file:
+///G:/Elite/Frontend/
+new/qoder/zest/zest/n
+ode_modules/vite/dist
+/node/chunks/config.j
+s:29592:54)
+    at async 
+transform (file:///G:
+/Elite/Frontend/new/q
+oder/zest/zest/node_m
+odules/rollup/dist/es
+/shared/node-entry.js
+:21246:16)
+    at async ModuleLo
+ader.addModuleSource 
+(file:///G:/Elite/Fro
+ntend/new/qoder/zest/
+zest/node_modules/rol
+lup/dist/es/shared/no
+de-entry.js:21474:36)
+[39m
